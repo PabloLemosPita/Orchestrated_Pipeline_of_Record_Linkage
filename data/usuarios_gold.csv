@@ -1,0 +1,501 @@
+CPF,nome_completo,sexo,pais,estado,rua,numero,cep,data_nascimento
+71327422153,Guiomar Almeida Cardoso,female,Brazil,Paraíba,Rua Vinte E Dois ,4567,66578,1987-06-21
+34581768832,Guildo Bastião Costa Sales,male,Brazil,Rondônia,Rua Maranhão ,3214,88220,1963-11-24
+44761568632,Adonai Abelâmio da Paz da Cruz,male,Brazil,Paraná,Rua Minas Gerais ,1860,19037,1993-11-13
+82772265681,Reno Maurílio da Rocha Ribeiro,male,Brazil,São Paulo,Rua Doze ,4234,28110,1984-04-13
+52826676627,Rosemere Freitas da Rosa,female,Brazil,Mato Grosso do Sul,Rua Alagoas ,8367,39486,1964-11-10
+62090132382,Bendita Lice Rezende Cavalcanti,female,Brazil,Tocantins,Rua Três,3969,60775,1985-04-07
+49452520980,Aurelino Isidro Lima Cardoso,male,Brazil,São Paulo,Rua Principal,5535,68934,1971-09-09
+47270764669,Alaíde da Luz Moura,female,Brazil,Mato Grosso do Sul,Rua Carlos Gomes,3339,22146,1976-05-11
+62920860388,Socorro da Costa Ramos,female,Brazil,Amazonas,Rua Dois,3127,45309,1956-09-06
+71203574602,Eduardo Verdi Nogueira Monteiro,male,Brazil,Ceará,Rua Paraná ,5251,51255,1962-12-02
+45241966170,Jaques Leonício da Conceição Cardoso,male,Brazil,Mato Grosso,Rua Pará ,4605,65563,1958-08-23
+85866303357,Adonias da Costa Caldeira,male,Brazil,Goiás,Rua São Luiz ,431,82606,1955-02-24
+84220709898,Denis Arlindo Souza Lopes,male,Brazil,Paraíba,Avenida Brasil ,5718,98579,1979-11-18
+31593234446,Francisco de Borja Edmur Lima da Rosa,male,Brazil,Paraíba,Rua Doze ,3603,74279,1973-12-25
+51721772787,Claudeci Brigite Pires da Cunha,female,Brazil,Maranhão,Avenida Vinícius de Morais,3963,35754,1995-06-14
+53225625073,Clodomiro Isac Fogaça Costa,male,Brazil,Pará,Rua Dezesseis de Maio,1849,69480,2000-08-17
+82186470819,Ataíde Evêncio Rezende Costa,male,Brazil,Roraima,Rua São Paulo ,407,40146,1970-01-03
+20488558939,Adruzilo Rosário Monteiro da Luz,male,Brazil,Rondônia,Rua Onze ,8141,80126,1957-02-26
+90968880793,Clair Martins Nascimento,female,Brazil,Espírito Santo,Rua Dezessete ,7484,13742,1953-08-24
+93880359837,Pepe Evandro Castro da Paz,male,Brazil,Mato Grosso,Rua da Saudade,1121,60509,1951-05-21
+21766209230,Dioclene Jadiara Nogueira Santos,female,Brazil,Amapá,Rua Tiradentes ,4378,60550,1949-10-05
+23987925077,Oceano Araújo Duarte,male,Brazil,São Paulo,Rua Dezenove de Outubro,533,42695,1968-01-16
+41597018905,Veridiana Nascimento Castro,female,Brazil,Maranhão,Rua Vinte E Quatro de Outubro,8057,22626,1973-12-05
+08983402178,Donaldo Noé Porto Melo,male,Brazil,Distrito Federal,Rua Vinte E Dois ,3053,50735,1975-09-16
+99830817464,Juvena Castro da Luz,female,Brazil,Tocantins,Rua São Francisco ,4535,25158,1973-04-10
+20457007494,Agar Souza da Costa,female,Brazil,Mato Grosso,Rua Minas Gerais ,2016,23955,1993-05-24
+35916944616,Ludovino Melo Silva,male,Brazil,Alagoas,Avenida da Legalidade,7671,66538,1948-05-18
+34457425358,Herculana Jesus Fernandes,female,Brazil,Goiás,Rua Santa Maria ,9115,39661,1971-04-18
+42136389604,Ramberto Nogueira Campos,male,Brazil,Paraná,Rua São José ,6045,23174,1960-06-21
+49568146271,Fernanda Cleonei Nogueira Ferreira,female,Brazil,Rio de Janeiro,Rua Dezenove de Outubro,9681,58025,1983-04-09
+63303823013,Corina Alaíde Fogaça Alves,female,Brazil,Sergipe,Rua Três,8959,34375,1993-07-16
+32908641699,Edinéia da Mata Moraes,female,Brazil,Rio de Janeiro,Rua Paraná ,9137,60204,2000-08-01
+05381294775,Edilaine Amina Santos Pereira,female,Brazil,Goiás,Travessa dos Martírios,4759,95616,1985-08-11
+34944795473,Wilson Fernandes de Souza,male,Brazil,Rio Grande do Norte,Avenida Brasil ,7584,77816,1969-06-01
+68224134272,Ary Cavalcanti Santos,male,Brazil,Sergipe,Rua Vinte E Um,7486,72493,1974-01-21
+95545897548,Ciciane Pereira Rocha,female,Brazil,Goiás,Rua Santa Maria ,2839,26854,1949-09-30
+51670616144,Jane Betina Teixeira Cavalcanti,female,Brazil,Rio Grande do Sul,Rua Duque de Caxias ,7422,19841,1991-08-14
+15769536403,Aparício Barros Duarte,male,Brazil,Piauí,Rua Pernambuco ,3902,71469,1967-02-09
+78714817735,Amílcar Sancler Costa Porto,male,Brazil,Minas Gerais,Rua Santa Catarina ,8628,36806,1952-12-24
+38384430328,Íven Feliz Mendes Caldeira,male,Brazil,Pará,Rua Rui Barbosa ,7401,90789,1955-02-11
+18470545218,Jadirene Emi Souza Dias,female,Brazil,Pernambuco,Rua Amazonas ,2524,49164,1980-01-02
+68305903451,Jacinta Anick da Paz Nascimento,female,Brazil,Espírito Santo,Beco dos Namorados,6499,44059,1959-02-05
+27219839743,Sérgio Mendes Mendes,male,Brazil,Pará,Rua Rui Barbosa ,1041,99555,1986-12-20
+27761045171,Ndrea Elsa Nascimento Gonçalves,female,Brazil,Amazonas,Rua Primeiro de Maio ,1616,49788,1999-12-12
+21094969910,Léccio João Caldeira Nogueira,male,Brazil,Acre,Rua Vinte de Setembro,8463,90860,1998-12-05
+84651738349,Luiziane de Souza Alves,female,Brazil,Pará,Rua Piauí ,9351,11470,1948-09-10
+30845296035,Amelly Marilde da Rosa Martins,female,Brazil,Ceará,Rua Paraíba ,7610,65598,1962-07-06
+78835067437,Quírio Araújo Nunes,male,Brazil,Amazonas,Rua Dom Pedro Ii ,6341,44942,1944-10-11
+63417154237,Andrés Liberal Lopes Nogueira,male,Brazil,Rio Grande do Sul,Travessa dos Açorianos,8419,60615,1950-09-02
+06266801729,José Rodrigues Rodrigues,male,Brazil,Ceará,Rua Piauí ,646,76165,1948-06-21
+09212055851,Imaculada da Rocha Rezende,female,Brazil,Alagoas,Rua Dois,1701,55326,1990-05-10
+01686345526,Edgar Léccio Costa Almeida,male,Brazil,Rondônia,Rua Rio de Janeiro ,2318,46152,1997-03-09
+44092253095,Adriana Julie Pereira Fernandes,female,Brazil,Maranhão,Rua São José ,9103,26374,1965-10-10
+45178639387,Ariel Nunes Pires,male,Brazil,Paraná,Rua Dois,3081,44838,1975-07-02
+96837268338,Apolo Rocha Fernandes,male,Brazil,Bahia,Rua Amazonas ,3005,43410,1992-02-21
+39865666852,Samaritano Martins Silveira,male,Brazil,Pará,Rua Santos Dumont ,2839,82674,1980-03-11
+32916693781,Quéli Souza Castro,male,Brazil,Espírito Santo,Travessa dos Martírios,2331,17580,1946-07-09
+19040650018,Liberal da Mota da Mata,male,Brazil,Tocantins,Rua São Luiz ,567,28296,1978-01-08
+03394430020,Oldete Brígida Cavalcanti Silveira,female,Brazil,Pernambuco,Rua Primeiro de Maio ,1476,70614,1992-03-28
+98723214301,Indra Rodrigues Monteiro,male,Brazil,Amazonas,Rua Das Flores ,1433,71824,1992-04-25
+36343250916,Tobias Teixeira Monteiro,male,Brazil,Santa Catarina,Avenida Vinícius de Morais,2115,91366,1986-07-23
+67020045534,Adalgisa Novaes Peixoto,female,Brazil,São Paulo,Rua Paraná ,7318,13272,1997-04-22
+29275491798,Anísia Freitas Dias,female,Brazil,Ceará,Rua Quatro,6865,95039,1950-03-27
+49755339750,Adonias das Neves Alves,male,Brazil,Santa Catarina,Rua Quatro,32,94270,1958-07-01
+31050364042,Jane Tiara Lopes Moura,female,Brazil,Alagoas,Rua Vinte de Setembro,8539,70943,1982-03-14
+54349113729,Jucimara Traia da Luz Vieira,female,Brazil,São Paulo,Rua São Luiz ,1437,42975,1992-04-13
+95152781457,Yassmim Isabela Rezende Dias,female,Brazil,Alagoas,Rua Um,2409,32359,1983-04-24
+41703668129,Augusta Ariovanda Lima Aragão,female,Brazil,Rio de Janeiro,Rua Mato Grosso ,5703,32968,1981-08-24
+39368645118,Nelson Gonçalves das Neves,male,Brazil,Sergipe,Avenida da Legalidade,4340,31537,1959-06-21
+46765651128,Cílio Álvaro Ferreira Santos,male,Brazil,São Paulo,Rua Vinte E Dois ,1326,83267,1986-10-07
+37829726841,Caterine Moraes Moreira,female,Brazil,Rio de Janeiro,Rua Vinte de Setembro,440,59349,1987-05-24
+39024201125,Germana da Cruz Lima,female,Brazil,Maranhão,Rua São Paulo ,2686,50798,1946-01-28
+46927710657,Gervásio Mendes Nunes,male,Brazil,Amazonas,Rua Doze ,8601,56993,1948-07-13
+25289071708,Lea da Cruz Alves,female,Brazil,Ceará,Rua Treze de Maio ,7889,79804,1997-01-09
+34329171229,Massi Gilda Cardoso Rezende,female,Brazil,Maranhão,Rua Dom Pedro Ii ,9522,70849,1979-06-08
+20751894782,Sidraque Campos Rodrigues,male,Brazil,Rio de Janeiro,Rua da Saudade,3535,86214,1984-03-24
+03096155395,Geruza Gilciane Moreira Gonçalves,female,Brazil,Rio Grande do Sul,Rua Carlos Gomes,6841,16657,1968-11-20
+36963175878,Sirene Diana Araújo da Mata,female,Brazil,Pará,Rua São Pedro ,1598,10048,1976-04-16
+73410460377,Baltasar Nascimento Novaes,male,Brazil,Paraná,Rua Santa Catarina ,2256,46212,1964-07-25
+82221379321,Madaleno Teixeira Duarte,male,Brazil,Mato Grosso,Beco dos Namorados,731,45834,1999-01-29
+27433790916,Regino Melo das Neves,male,Brazil,Rio Grande do Sul,Rua São Paulo ,6948,24557,1984-04-24
+73830515585,Dioclécia Elma da Cruz Viana,female,Brazil,Roraima,Rua Dom Pedro Ii ,7957,88060,1973-02-05
+12653490172,Neusita Taimara Nunes Gomes,female,Brazil,São Paulo,Rua Mato Grosso ,6030,12142,1962-07-17
+12136396591,Maridelza Rafaele da Mata Barros,female,Brazil,Sergipe,Rua Duque de Caxias ,3372,83419,1968-03-06
+40683752435,Berenice Adriana Oliveira Gomes,female,Brazil,Acre,Rua Principal,736,89614,1983-02-07
+89315015864,Thaís Fogaça Souza,female,Brazil,Goiás,Rua Paraíba ,1666,77633,1969-06-21
+10921712190,Ermitério Azélio Duarte Peixoto,male,Brazil,Sergipe,Rua Mato Grosso ,9584,88581,1982-11-25
+94696927371,Edmur Alberico Barbosa Vieira,male,Brazil,Mato Grosso,Rua Paraíba ,8867,19145,1994-05-31
+98470480404,Elzira Rosângela Pires Barbosa,female,Brazil,Santa Catarina,Rua Carlos Gomes,341,91475,1947-02-15
+89257087641,Venceslau Rocha Nunes,male,Brazil,Alagoas,Rua Duque de Caxias ,9138,66017,1983-09-29
+93017235847,Caetano Gerson da Rosa Jesus,male,Brazil,Rio Grande do Norte,Rua Bela Vista ,8353,10559,1952-12-29
+41809952942,Jássia Gomes da Luz,female,Brazil,Rondônia,Rua Principal,9584,29671,1967-12-26
+18509378488,Alano Tadeu Santos Ferreira,male,Brazil,Goiás,Rua Dezenove de Outubro,2419,66410,1986-05-07
+65919435986,Kate Zoraida Castro da Cruz,female,Brazil,Espírito Santo,Rua Treze ,8467,56280,1989-10-15
+64669345993,Almiro da Cruz Pires,male,Brazil,Rio Grande do Sul,Rua Bela Vista ,6019,72371,1995-03-01
+29295680519,Ariane Viana Moura,female,Brazil,Distrito Federal,Rua Primeiro de Maio ,3728,51701,1953-09-16
+84367291916,Iolanda Pereira da Costa,female,Brazil,Rio de Janeiro,Rua Vinte E Dois ,3336,65589,1953-10-14
+10811862286,Onira da Luz Sales,female,Brazil,Paraíba,Rua Dom Pedro Ii ,7796,95819,1972-08-27
+02572052183,Brígida da Rocha de Souza,female,Brazil,Goiás,Rua Paraíba ,2230,55780,1982-07-16
+15294020155,Inês da Cunha Barros,female,Brazil,Goiás,Rua Paraná ,1189,34217,1996-11-17
+10623212435,Hirondino Quírio Barros Jesus,male,Brazil,Goiás,Rua Um,3952,17632,1948-09-10
+47529129271,Sandra Gilcenira da Cruz Moreira,female,Brazil,Minas Gerais,Rua São Pedro ,4219,60776,1962-04-15
+41166214594,Carolina Fernandes Oliveira,female,Brazil,Pará,Rua Um,1671,51046,1980-07-24
+57163171660,Benta Carlota Gonçalves Jesus,female,Brazil,Espírito Santo,Rua Vinte E Dois ,6373,84380,1963-11-28
+53885174417,Baldemar Aldaír Moura Nascimento,male,Brazil,Mato Grosso,Rua Dezessete ,7049,14486,1984-03-22
+26550436795,Noame Betino Farias Aragão,male,Brazil,Maranhão,Rua Paraíba ,3725,18248,1982-05-01
+38723305774,Marilena Castro Nascimento,female,Brazil,Piauí,Rua Maranhão ,5879,45523,1963-05-07
+96246020826,Elisiário Paulo Cardoso Campos,male,Brazil,Pernambuco,Rua Dezenove de Outubro,6317,17395,1984-01-03
+14906280352,Vicente Sales Teixeira,male,Brazil,Espírito Santo,Rua São Sebastiao ,5408,93170,1983-07-14
+49879789488,Nájela Cardoso Dias,female,Brazil,Pernambuco,Rua Vinte E Dois ,8328,90815,1966-04-13
+37968943213,Ercília Viana Caldeira,female,Brazil,São Paulo,Rua Castro Alves ,7932,18825,1971-02-08
+45989810899,Ademar Alves Fogaça,male,Brazil,Espírito Santo,Rua Santo Antônio ,5144,81883,1985-01-14
+79748102876,Clife Nádege da Mata Nunes,male,Brazil,Rio de Janeiro,Rua São José ,2485,81631,1955-10-10
+24746489461,Yane Thaíse Aragão Silveira,female,Brazil,Pernambuco,Rua Pará ,4055,99344,1973-11-02
+72911266467,Estélio Pepe Rocha Rezende,male,Brazil,Acre,Rua Quinze de Novembro ,900,57324,1950-05-29
+06659388400,Rosivalda Eveline Pires Carvalho,female,Brazil,Espírito Santo,Rua Santo Antônio ,4317,23834,1950-12-22
+89783060957,Rute Fogaça Gonçalves,female,Brazil,Paraíba,Rua Mato Grosso ,8827,41180,1945-07-11
+87961082766,Durvalino Jociano Porto Martins,male,Brazil,Rondônia,Rua Treze de Maio ,5682,53266,1967-02-16
+36410931884,Prado Gastão da Conceição da Rocha,male,Brazil,Goiás,Travessa dos Açorianos,2484,57683,1947-11-27
+81240655272,Miguel Ramiro Silva Freitas,male,Brazil,São Paulo,Rua Onze ,4628,27121,1974-11-17
+34899542052,Eveline Vieira Ramos,female,Brazil,Rio Grande do Norte,Rua Dezessete ,8516,68407,1994-12-05
+10912667108,Vladimiro da Mota Campos,male,Brazil,Pernambuco,Rua Treze de Maio ,8339,87915,1958-10-12
+45995769097,Manassés Nicola Duarte Farias,male,Brazil,Paraná,Rua Dom Pedro Ii ,9088,54116,1946-08-06
+06293686526,Gregória Mariléia Ramos Gonçalves,female,Brazil,Pará,Rua Dezessete ,5732,29450,1989-08-20
+23156250228,Santana Renato Rezende Araújo,male,Brazil,Sergipe,Rua Dezessete ,5361,20986,1991-02-26
+15994438158,Marliene Sineide Carvalho Araújo,female,Brazil,Mato Grosso,Avenida da Legalidade,365,76311,2001-02-05
+99686763057,Areta Dircenéia Nunes Rodrigues,female,Brazil,São Paulo,Rua Santos Dumont ,7781,86607,1978-03-18
+88581810348,Valgi Márlon Nascimento Almeida,male,Brazil,Pará,Beco dos Namorados,9720,65997,1971-02-17
+67716602742,Lascívia Alzira Lima Jesus,female,Brazil,Amazonas,Rua São Sebastiao ,6945,78176,1949-06-25
+66746630729,Hildebranda Jadirene Oliveira Aragão,female,Brazil,Mato Grosso,Rua Vinte de Setembro,8016,65896,1978-09-29
+20784032731,Bibiana Leontina Araújo Oliveira,female,Brazil,Amazonas,Rua Vinte E Dois ,2852,91026,1982-02-10
+99646391005,Dolores da Cruz Vieira,female,Brazil,Roraima,Rua Amazonas ,4653,95706,1952-11-19
+34287670783,Dalila Diana Moraes Campos,female,Brazil,Minas Gerais,Rua Santo Antônio ,8712,83086,1965-02-16
+84914996833,Vidálio Olegário Fernandes Teixeira,male,Brazil,Maranhão,Rua São Pedro ,9713,90476,1956-04-15
+45438658970,Eneias da Cunha Fernandes,male,Brazil,Acre,Rua Treze de Maio ,1640,81826,1999-05-31
+19680550359,Ngela Sales Melo,female,Brazil,Tocantins,Avenida D. Pedro Ii,298,25971,1969-04-19
+40011109547,Bernarda da Rocha Barbosa,female,Brazil,Alagoas,Rua Das Flores ,5197,64387,1952-11-14
+54409680813,Arménio Rodrigues Silva,male,Brazil,Distrito Federal,Rua Piauí ,6712,82026,1965-03-14
+02665574263,Jandira Ribeiro Viana,female,Brazil,Amapá,Rua São Sebastiao ,3583,94412,1948-12-31
+37171047977,Monya Maritana Fernandes Jesus,female,Brazil,Mato Grosso do Sul,Rua São Francisco ,6976,20665,1955-03-23
+68510252466,Elizabeth Dafne Rocha Castro,female,Brazil,Santa Catarina,Rua Espirito Santo ,3400,46531,1975-12-08
+08698634519,Enoque Hélvio Carvalho Cavalcanti,male,Brazil,Piauí,Rua São José ,5175,21236,1952-11-29
+59441705678,Sulene Araújo Rocha,female,Brazil,Ceará,Rua Primeiro de Maio ,8220,46698,1963-07-26
+09844417096,Elgar Santos Porto,male,Brazil,Piauí,Rua Rui Barbosa ,2869,96950,1972-08-09
+79082384841,Simauro Aragão da Cruz,male,Brazil,Rio Grande do Norte,Rua Santos Dumont ,1768,88175,1991-06-20
+43267761366,Evaristo Estélio Caldeira Freitas,male,Brazil,Rondônia,Rua Treze de Maio ,6440,93687,1996-11-29
+41177233780,Erlese Moura Ferreira,female,Brazil,Mato Grosso,Rua Um,9710,55098,1947-10-03
+99140466048,Nascimento Agenor Rezende Duarte,male,Brazil,Paraná,Rua São Francisco ,3135,58564,1949-04-20
+29555295841,Julião Carmério Monteiro Rezende,male,Brazil,São Paulo,Rua Um,5953,73416,1975-06-10
+03975536453,Râdamas Felismino Costa Aragão,male,Brazil,Rio Grande do Sul,Rua Dezenove de Outubro,9226,26272,1996-07-16
+92300341780,Saula de Souza Carvalho,female,Brazil,Distrito Federal,Rua Santa Catarina ,2998,60631,1974-02-16
+99982294154,Hélvio Secundino Fogaça Duarte,male,Brazil,São Paulo,Rua Dois,9089,87767,1977-01-13
+94520713811,Laír Malu Pereira Silveira,female,Brazil,Maranhão,Rua Quatro,560,94486,1972-02-09
+88834810630,Cirleni Aragão da Mota,female,Brazil,São Paulo,Rua Primeiro de Maio ,4956,70134,1963-09-14
+55788601838,Dagmar Marco Lima Nascimento,male,Brazil,Maranhão,Rua Pará ,5125,15361,1974-07-28
+39481477259,Ivani Elisângela das Neves Monteiro,female,Brazil,Rio Grande do Sul,Rua Um,776,38502,1979-10-05
+94899796929,Kalinka Manuela Ferreira Campos,female,Brazil,Pernambuco,Rua Santa Maria ,1266,19871,1982-07-22
+87606348755,Salustiano Eduardo Dias Moraes,male,Brazil,Rondônia,Rua Paraíba ,2265,20307,1999-10-04
+99802480421,Norma Pinto Barros,female,Brazil,Rio de Janeiro,Avenida da Legalidade,9744,11965,1985-06-01
+19472833932,Rosenei Sônia Viana Farias,female,Brazil,Alagoas,Rua Dezessete ,3780,83494,1950-09-26
+21374250254,Zaido Bruce Cardoso das Neves,male,Brazil,Ceará,Rua Castro Alves ,3250,23329,1959-02-08
+06564834533,Jofre Luís Figo Rodrigues Souza,male,Brazil,Ceará,Rua Quatro,578,54565,1968-07-27
+95166427140,Deuvanira Sulene Farias Sales,female,Brazil,Pará,Avenida Vinícius de Morais,5664,46704,1959-05-02
+15707820664,Sônia Iracema de Souza da Costa,female,Brazil,Santa Catarina,Rua Das Flores ,5460,24350,1986-11-08
+49285873922,Erlese Sônia Nunes Barbosa,female,Brazil,Pernambuco,Rua São Sebastiao ,4741,63264,2000-06-07
+05152215759,Robim Fogaça Cardoso,male,Brazil,Amapá,Rua Dezenove de Outubro,2236,58389,1962-05-18
+90716473197,Nil da Rosa da Paz,male,Brazil,Goiás,Rua da Paz ,3042,43122,1953-03-30
+33428652746,Marga Ngela Moura da Rocha,female,Brazil,Amapá,Avenida Brasil ,2332,73497,1979-09-28
+01950423535,Joselino Aurelino Caldeira Silva,male,Brazil,Amazonas,Beco dos Namorados,6831,57839,1959-12-10
+38558309164,Alani Gisela Dias Dias,female,Brazil,Bahia,Rua Treze de Maio ,5921,38688,1984-03-08
+21958210100,Everalda Edinaura Fernandes Fernandes,female,Brazil,Alagoas,Rua Maranhão ,4846,27898,1981-06-17
+56553986276,Kleydianne Carina Ferreira da Luz,female,Brazil,Tocantins,Rua Pernambuco ,3250,40728,1953-06-09
+37349565270,Elba da Conceição Carvalho,female,Brazil,Rondônia,Rua Pernambuco ,9865,55501,1961-05-12
+39920645110,Déborah Fogaça Rocha,female,Brazil,Maranhão,Rua Um,6487,39790,1978-04-18
+64297967520,Adonai Belmiro Rezende Aragão,male,Brazil,Rondônia,Rua São João ,4213,75027,1992-04-20
+18869262310,Décio Vieira Viana,male,Brazil,Sergipe,Rua José Bonifácio ,7485,82173,1988-05-10
+76666604941,Erlese Lenícia Costa Barros,female,Brazil,São Paulo,Avenida da Legalidade,9392,72597,1973-08-04
+89069952786,Esmirna da Luz Caldeira,female,Brazil,Santa Catarina,Rua Castro Alves ,8650,76159,2000-05-12
+76675890105,Cauani da Mata Farias,female,Brazil,Amazonas,Rua Dezenove de Outubro,9831,37833,1948-01-19
+42733967163,Adriano Dias Alves,male,Brazil,Alagoas,Avenida Vinícius de Morais,1767,87133,1988-06-11
+30044509626,Frederica Gonçalves Pires,female,Brazil,Alagoas,Rua Dom Pedro Ii ,9308,92304,1975-10-09
+11755177290,Gusmão Vieira da Rosa,male,Brazil,Ceará,Rua Quatro,2428,68056,1986-01-06
+14568699802,Primo Oliveira Ribeiro,male,Brazil,Rio de Janeiro,Rua Santos Dumont ,6410,39874,1955-07-11
+18871711924,Osmano Fernão da Cunha Rezende,male,Brazil,Rondônia,Rua Paraíba ,938,61581,1953-03-28
+22043796109,Elmar da Luz da Mata,male,Brazil,Maranhão,Rua Treze de Maio ,5754,71308,1990-03-24
+01370504530,Alba Guilhermina Rodrigues das Neves,female,Brazil,Mato Grosso do Sul,Rua Santo Antônio ,4536,74792,1979-10-29
+67600847638,André Rocha Pires,male,Brazil,Acre,Rua Paraná ,2085,79723,1979-05-24
+57846804825,Sário Pereira Freitas,male,Brazil,Pernambuco,Avenida D. Pedro Ii,9824,82382,1998-03-02
+49534720666,Josselino Teixeira Monteiro,male,Brazil,Goiás,Rua Mato Grosso ,305,18793,1950-11-05
+54685092355,Mariara Lima da Conceição,female,Brazil,Tocantins,Rua Três,1057,42641,1994-05-26
+23924945380,Fabiele Moreira Campos,female,Brazil,Distrito Federal,Rua Dezesseis de Maio,4670,43496,2000-06-13
+74090833449,Gervásio Natércio Ferreira Freitas,male,Brazil,Piauí,Rua Amazonas ,7615,89344,1963-09-29
+52244216816,Ciciane Ramos Gomes,female,Brazil,Tocantins,Rua Rio de Janeiro ,5980,35283,1998-06-12
+35536026286,Terumi Albenisa Ribeiro Melo,female,Brazil,Paraná,Rua Belo Horizonte ,2507,27062,1966-05-16
+79676254792,Edir Araújo da Mata,male,Brazil,Rio Grande do Sul,Rua São Paulo ,9336,63177,1997-11-15
+79159478714,Anael Ferreira Carvalho,male,Brazil,Rio Grande do Norte,Rua São Jorge ,1723,19845,1996-06-29
+04830016119,Sénio Araújo Silva,male,Brazil,Rondônia,Rua Boa Vista ,1071,51285,1984-12-03
+31563618560,Emídio Teodemiro Viana Barros,male,Brazil,Pernambuco,Rua Castro Alves ,6234,16701,1962-09-18
+39630863004,Rúbia Farias Mendes,female,Brazil,Acre,Rua Maranhão ,2634,94053,1978-03-14
+00922262612,Noilves Catrina Moreira Silveira,female,Brazil,Roraima,Rua Amazonas ,9759,85640,1960-04-03
+14676174684,Latiffa Antônia Ferreira Viana,female,Brazil,Pará,Rua Piauí ,2815,18582,1957-12-14
+88510893611,Hortênsia Deodira Rezende Campos,female,Brazil,Paraíba,Rua da Saudade,1754,71960,1951-03-23
+98817257817,Nestor Aziz Araújo Rezende,male,Brazil,Sergipe,Travessa dos Martírios,6241,85681,1981-05-28
+70791863603,Creusa Fogaça Aragão,female,Brazil,Amazonas,Rua José Bonifácio ,6911,53495,1981-04-24
+54949522669,Marito Araújo Almeida,male,Brazil,Santa Catarina,Rua Doze ,9273,11406,1972-03-22
+70138379058,Vicente Gonçalo Silveira Jesus,male,Brazil,Roraima,Rua Treze ,5555,17854,1984-01-18
+48643252967,Donzílio Élsio Pinto Vieira,male,Brazil,Roraima,Rua Dois,8590,92493,1972-05-08
+24662801258,Leonara Edilaine Ramos Barbosa,female,Brazil,Minas Gerais,Rua Paraná ,6303,93007,1965-04-16
+50576533423,Romário Bértil Silveira Peixoto,male,Brazil,Piauí,Rua Dois,5268,53880,2000-03-04
+84553121872,Janete Caldeira Rodrigues,female,Brazil,Mato Grosso,Rua Minas Gerais ,5936,92759,1960-03-26
+43245160922,Verônica Miriã Campos Costa,female,Brazil,Mato Grosso do Sul,Rua Santo Antônio ,7878,95996,1945-02-27
+64399223395,Valdinéia Aimê Gonçalves Ferreira,female,Brazil,Tocantins,Beco dos Namorados,7289,14243,1949-09-16
+02226389413,Alejandra Dias Almeida,female,Brazil,Goiás,Rua Tiradentes ,2583,54586,1990-04-14
+28324586752,Lígia Ennya da Rocha Gomes,female,Brazil,Espírito Santo,Rua Quatro,3831,83337,1958-04-24
+61879950443,Vladislava Carlúcia Ribeiro Pinto,female,Brazil,Goiás,Rua Carlos Gomes,4651,44754,1987-09-28
+68601285855,Evandro Élio da Paz da Cunha,male,Brazil,Bahia,Rua Minas Gerais ,3368,23647,1996-05-30
+81061941380,Zoneide Lopes Rodrigues,female,Brazil,Pernambuco,Rua São Sebastiao ,8835,19720,1971-09-19
+28907107655,Melco Jesus Novaes,male,Brazil,Paraná,Rua São Sebastiao ,9799,73477,1968-11-29
+10952655278,Sabino Erico Barros Santos,male,Brazil,Pernambuco,Avenida da Democracia,4150,93260,1979-11-16
+37028170555,Elmano Quéli Teixeira Farias,male,Brazil,Piauí,Rua Castro Alves ,6934,82678,1976-09-21
+32886826468,Queija Ramos Duarte,female,Brazil,Distrito Federal,Rua Paraíba ,7936,28450,1968-07-11
+97606123828,Quinota Sales Rocha,female,Brazil,Paraíba,Rua Rio de Janeiro ,6436,66679,1950-07-14
+89738681589,Zeneide Sales Rezende,female,Brazil,Roraima,Rua Carlos Gomes,3363,93681,1983-11-22
+00312715040,Elis da Conceição Dias,female,Brazil,Amapá,Rua Carlos Gomes,2883,71261,1975-02-18
+93431400079,Antelmo Fulgêncio Gonçalves Fogaça,male,Brazil,São Paulo,Travessa dos Martírios,2214,78352,1960-02-02
+86958114100,Hipólito Sauro da Conceição Nascimento,male,Brazil,Espírito Santo,Rua Vinte E Um,4590,42206,1979-08-29
+97254631894,Lélia Campos da Mata,female,Brazil,Rio Grande do Norte,Rua Pará ,6685,25287,1969-01-25
+78742780657,Miqueias Monteiro Silveira,male,Brazil,Mato Grosso do Sul,Rua Santa Maria ,4714,55628,1946-04-27
+06482837494,Sílvia Penha Gonçalves Farias,female,Brazil,Paraná,Rua Belo Horizonte ,6417,53957,1947-12-20
+34118924881,Serafina Adélia Almeida Fogaça,female,Brazil,Roraima,Rua Minas Gerais ,961,60965,1974-07-05
+32288858372,Bernardete Oliveira Peixoto,female,Brazil,Mato Grosso,Rua Vinte E Dois ,7370,51913,1990-05-17
+05392755346,Ruperto Ary Nascimento Moraes,male,Brazil,Roraima,Rua João Xxiii,8526,40379,1973-12-15
+35254360204,Giani Martins Araújo,male,Brazil,Goiás,Avenida D. Pedro Ii,5285,25729,1987-08-14
+24028200761,Rosalina Noara Rezende Ribeiro,female,Brazil,Pernambuco,Rua Vinte E Quatro de Outubro,9461,96379,1976-02-15
+86130227498,Georgina Luzia Nascimento Castro,female,Brazil,Acre,Rua Santa Luzia ,4305,69579,1962-07-02
+71407569158,Heloísa da Conceição Sales,female,Brazil,Roraima,Rua Santa Catarina ,4599,26089,1951-12-26
+29320061881,Giselle Wanda Campos da Rosa,female,Brazil,Ceará,Rua Duque de Caxias ,680,83771,1953-04-29
+42481377969,Efigênia Sineide Campos Alves,female,Brazil,Acre,Rua José Bonifácio ,9485,23884,1952-03-22
+96787380774,Branca Mendes Moreira,female,Brazil,Acre,Rua Belo Horizonte ,4411,70311,1951-11-09
+17354344799,Olívia Minervina Novaes Cardoso,female,Brazil,Paraíba,Rua da Saudade,9433,88584,1964-02-15
+88703904919,Érico Messias Jesus Castro,male,Brazil,Distrito Federal,Rua Onze ,6634,46576,1993-11-08
+68291853568,Aquira Moreira Martins,male,Brazil,Pará,Rua São Francisco ,6980,87167,1998-09-04
+09677687209,Anadir Oliveira Melo,female,Brazil,Espírito Santo,Avenida Vinícius de Morais,8632,81942,1991-09-09
+42042994315,Nemo Rodrigo Pinto da Cruz,male,Brazil,Amapá,Rua São João ,5255,55923,1954-07-27
+46061801332,Josie Auta Ribeiro Lima,female,Brazil,Acre,Rua João Xxiii,6818,33245,1945-02-12
+43630085685,Lija Monteiro Moura,female,Brazil,Goiás,Avenida D. Pedro Ii,7091,89476,1952-03-20
+87673821032,Mercedes Ferreira Lopes,female,Brazil,São Paulo,Rua Treze de Maio ,9134,38708,1975-07-16
+85803046501,Nivaldo Germano Novaes da Rocha,male,Brazil,Roraima,Rua Doze ,3279,10990,1998-10-31
+77707869310,Salete Gonçalves Pereira,female,Brazil,Sergipe,Rua Quinze de Novembro ,8897,20408,1950-07-19
+15644779709,Kleianne Divinéia Farias Almeida,female,Brazil,Piauí,Rua São José ,9268,79693,1945-06-20
+28014355101,Amy Evandra Sales Duarte,female,Brazil,Maranhão,Rua Das Flores ,6428,27424,1990-09-30
+66313280113,Cléia Ferreira Freitas,female,Brazil,Roraima,Rua Mato Grosso ,2358,96796,1996-04-21
+68773068085,Isac da Mata Monteiro,male,Brazil,Pernambuco,Rua Mato Grosso ,8258,26144,1961-08-15
+24889357127,Zeneida Deodora Campos Alves,female,Brazil,Distrito Federal,Rua Amazonas ,24,17636,1961-06-03
+81806421671,Damas Quintino Cavalcanti Silva,male,Brazil,Rio Grande do Sul,Rua Dom Pedro Ii ,6570,12181,1954-08-15
+08723929108,Césaro Novaes Moura,male,Brazil,Amapá,Rua Dezesseis de Maio,7295,80770,1984-10-13
+56009013398,Habacuque Ivan Melo Aragão,male,Brazil,Rio de Janeiro,Avenida Brasil ,7653,55341,1947-08-30
+14691089318,Josina Costa da Mata,female,Brazil,Roraima,Rua Minas Gerais ,2592,67713,1953-03-09
+81021844860,Rosângela Georgeta Ribeiro Moraes,female,Brazil,São Paulo,Rua Mato Grosso ,5843,38469,1996-10-08
+22595783920,Fabíola Argemira Lima Oliveira,female,Brazil,Amapá,Rua Pernambuco ,5829,97333,1945-06-07
+86812278677,Sereno Tomás Ferreira Castro,male,Brazil,Rio Grande do Sul,Rua Treze ,6382,55117,1969-08-10
+12618369563,Zaqueu Ravi Pereira da Conceição,male,Brazil,Santa Catarina,Rua Santos Dumont ,7037,89326,1969-05-07
+28803368959,Inamar Caldeira Lopes,female,Brazil,Espírito Santo,Rua Quinze de Novembro ,6882,65782,1968-12-19
+61555175226,Sílvio Rocha Melo,male,Brazil,Alagoas,Rua Carlos Gomes,1012,56545,1970-11-01
+16869117110,Jasão Mair da Mota Ramos,male,Brazil,Goiás,Rua Tiradentes ,1718,58081,1992-10-20
+89243285513,Cirilo Teixeira Pinto,male,Brazil,Rio de Janeiro,Rua Dois,7390,29722,1972-02-13
+18468080187,Ribca Querubim da Rosa Lopes,male,Brazil,Rio de Janeiro,Rua Vinte E Um,6398,47979,1963-09-23
+66660921297,Milton Márlon Nascimento de Souza,male,Brazil,Santa Catarina,Rua São Luiz ,7852,64202,1957-03-18
+14707053707,Rosa Davina Pinto Araújo,female,Brazil,Amapá,Rua Onze ,2388,60181,1975-03-25
+36721928337,Elisete Nogueira Nascimento,female,Brazil,Espírito Santo,Rua São Pedro ,9666,16703,1996-09-18
+68509552902,Madjer Tiago Barbosa Jesus,male,Brazil,Minas Gerais,Rua Santa Rita ,5023,40532,1965-03-18
+86478931830,Eloides Cavalcanti da Rocha,female,Brazil,Paraíba,Rua São Sebastiao ,4673,48668,1954-11-19
+67957409762,Ludgero Ramos Viana,male,Brazil,Pará,Rua Belo Horizonte ,3645,66229,1976-01-23
+98009499576,Samanta Iara da Cruz Rezende,female,Brazil,Ceará,Rua Rui Barbosa ,5077,79837,1984-07-24
+56808334831,Floriana Carla Campos Fernandes,female,Brazil,Roraima,Avenida D. Pedro Ii,1862,71548,1958-02-27
+10836024994,Francisco de Sales Melo Moraes,male,Brazil,Alagoas,Rua Doze ,3244,55487,1954-12-12
+33485226019,Mayara Carvalho da Rocha,female,Brazil,Ceará,Avenida da Legalidade,6092,50494,1998-01-06
+34747483898,Ticira Josilene Barros Silva,female,Brazil,Espírito Santo,Rua Espirito Santo ,4950,39398,1989-06-23
+97903384699,Teodomiro Melo Cavalcanti,male,Brazil,Roraima,Rua Sete de Setembro ,4877,36074,1953-05-12
+95321212913,Estélio Lineu Dias da Luz,male,Brazil,Rio de Janeiro,Rua Santa Catarina ,2872,19579,1980-07-01
+66449421519,Marinês Nunes Carvalho,female,Brazil,Paraíba,Rua Dois,2245,60950,1945-10-20
+30669175738,Vitório Fogaça Nascimento,male,Brazil,Acre,Rua José Bonifácio ,5025,51263,1948-07-21
+59991716908,Ivonete da Cruz Moreira,female,Brazil,Pará,Rua Um,5668,62731,1991-07-24
+32536549204,Eduarda Alísia Almeida Sales,female,Brazil,Amapá,Rua Piauí ,3478,59548,1969-09-22
+51710340068,Amâncio Iago da Conceição Nascimento,male,Brazil,Goiás,Rua Santa Maria ,7687,98728,1994-04-05
+47241217459,Augusto Lima Castro,male,Brazil,Espírito Santo,Rua Paraná ,3835,67263,1980-01-01
+89270499055,Honório Vilar  Freitas Porto,male,Brazil,Mato Grosso,Rua Doze ,8247,42900,1955-06-09
+48825852470,Alvarim Vicêncio da Costa Moreira,male,Brazil,Amazonas,Rua João Xxiii,1462,37755,1957-05-01
+30923661583,Leila Herculana Dias Novaes,female,Brazil,Goiás,Beco dos Namorados,3208,17082,1989-06-30
+31851409669,Yuri Nunes Moura,male,Brazil,Mato Grosso,Rua Pernambuco ,9706,46694,1955-04-24
+70891975454,Shirlei Oliveira das Neves,female,Brazil,Rio Grande do Norte,Rua Alagoas ,5888,78369,1953-09-17
+56621458250,Armelim Pereira Souza,male,Brazil,Santa Catarina,Rua Santo Antônio ,109,54982,1959-03-10
+26236111878,Emi Farias da Luz,female,Brazil,São Paulo,Rua Pará ,7978,35099,1997-04-24
+57854579593,Bendita Seleni Melo Mendes,female,Brazil,Roraima,Rua Amazonas ,3321,78625,1951-02-05
+69601256077,Dalila Costa Fernandes,female,Brazil,Maranhão,Rua São Luiz ,2291,78575,1982-08-02
+86741423319,Heitor Santos Silveira,male,Brazil,Acre,Rua Amazonas ,3206,64896,1959-07-01
+48717354432,Randolfo Elioenai Silva Freitas,male,Brazil,Amapá,Rua Dois,2671,16733,1947-02-14
+65832823086,Gávio Leão Ribeiro Caldeira,male,Brazil,Goiás,Rua Duque de Caxias ,6346,37570,1996-06-04
+86022159165,Loreto Max Rocha da Rocha,male,Brazil,Santa Catarina,Rua Belo Horizonte ,7750,51656,1987-10-13
+57964699823,Florentina Natalie Ferreira da Cruz,female,Brazil,Paraíba,Rua da Paz ,3607,10875,1944-12-28
+79107269015,Cenilda Carvalho Castro,female,Brazil,Rio de Janeiro,Rua Treze ,7661,38192,1994-11-02
+69966351217,Luciana Laís Lopes da Cruz,female,Brazil,Distrito Federal,Rua Quatro,9897,72592,1966-07-25
+27842141661,Benício Alves Viana,male,Brazil,Rio Grande do Norte,Rua Belo Horizonte ,1528,76664,1957-04-13
+76157846562,Sisínio Lima da Paz,male,Brazil,Bahia,Rua Sete de Setembro ,3635,21383,1984-08-09
+33349674595,Eduarda Eloides Moraes da Rocha,female,Brazil,Goiás,Rua Dois,4297,45691,1972-07-10
+60023601972,Armindo Zeferino Aragão Peixoto,male,Brazil,Rondônia,Rua Belo Horizonte ,8578,99022,1991-05-10
+41608566955,Noêmia Martins Gomes,female,Brazil,Ceará,Rua Rui Barbosa ,2345,53989,1975-02-04
+93198706429,Lícidas Rolim da Luz Melo,male,Brazil,Roraima,Rua Minas Gerais ,3610,74113,1946-12-23
+16098164871,Florentina Lima Rezende,female,Brazil,Pará,Rua Santos Dumont ,7605,90570,1978-05-21
+08244698608,Sales Ramos Moreira,male,Brazil,Acre,Rua Um,8957,70929,1973-12-20
+20403191471,Ventura Nascimento Ramos,male,Brazil,Acre,Rua Sete de Setembro ,6759,58806,1945-08-26
+30109259618,Elda Licelima Sales Vieira,female,Brazil,Rio Grande do Sul,Rua Santo Antônio ,7798,59536,1962-04-26
+92808076764,Cândice Rika Martins Moreira,female,Brazil,Amapá,Rua São João ,1641,82412,1950-12-13
+71613984179,Palmira Naiara Porto Porto,female,Brazil,Alagoas,Rua Santa Luzia ,2341,11310,1960-04-09
+85204523500,Alcione Cavalcanti Sales,female,Brazil,Roraima,Rua Minas Gerais ,525,79922,1983-01-31
+42738815001,Jandirene Teixeira Castro,female,Brazil,Minas Gerais,Rua Das Flores ,1573,93026,1977-03-24
+26834613243,Liliam Anunciação Farias de Souza,female,Brazil,Amazonas,Rua Bela Vista ,9017,98756,1973-04-15
+79690039384,Elizabeth Melo Novaes,female,Brazil,Mato Grosso,Rua Doze ,438,54430,1993-06-22
+40998044256,Wilson Castro Costa,male,Brazil,Distrito Federal,Rua Santa Luzia ,4373,22609,1956-10-19
+37275908520,Isabelle Olanda Caldeira Carvalho,female,Brazil,Pará,Rua Treze ,1044,59747,1967-02-13
+11976368387,Aléxio Oceano da Luz Carvalho,male,Brazil,Rondônia,Rua Paraíba ,723,79319,1963-11-15
+31531710718,Túlia da Cunha Pereira,female,Brazil,Minas Gerais,Rua Doze ,1299,68548,1951-09-11
+38855469449,Nájela Olímpia Santos Moura,female,Brazil,Paraíba,Rua Primeiro de Maio ,3694,19049,2000-01-01
+88139757636,Elen Campos Pinto,female,Brazil,Piauí,Travessa dos Açorianos,5476,97621,1970-12-05
+54066692936,Elizabete Dora Lima Lopes,female,Brazil,Bahia,Avenida Vinícius de Morais,5632,51633,2000-03-23
+74959352411,Ercílio Alves Duarte,male,Brazil,Pernambuco,Rua Maranhão ,2855,97794,1981-12-09
+01303230034,Laís Pinto Oliveira,female,Brazil,Rio Grande do Sul,Rua Dezesseis de Maio,4720,66686,1950-12-21
+50456367921,Albenisa Elizabete Almeida Gomes,female,Brazil,Amazonas,Rua São Pedro ,149,93394,1968-12-22
+61246653392,Vérter Caldeira da Mota,male,Brazil,Rio Grande do Sul,Rua Principal,1693,39239,1952-10-10
+71666689201,Jucielen Silva da Mota,female,Brazil,Rio Grande do Sul,Rua Vinte de Setembro,7524,13489,1989-01-17
+75703871813,Josselino Ermitério Souza da Rosa,male,Brazil,Espírito Santo,Beco dos Namorados,6022,62584,1975-09-08
+61740681220,Poliana da Rosa Gomes,female,Brazil,Piauí,Rua Santos Dumont ,9546,23354,1975-04-12
+03038139637,Arsénio Olivier Teixeira Rocha,male,Brazil,Espírito Santo,Rua Amazonas ,5597,54557,1977-07-26
+86871438681,Florisbela Yvone Nogueira das Neves,female,Brazil,Espírito Santo,Rua Maranhão ,3409,10374,1983-07-17
+52214898468,Roboredo Germano Dias Ferreira,male,Brazil,Pará,Rua Maranhão ,4974,47494,1970-02-07
+58784749130,Felicíssimo Santos Fogaça,male,Brazil,Minas Gerais,Rua Um,5123,33551,1998-06-15
+30618647848,Angelino David Barbosa Castro,male,Brazil,Rio Grande do Sul,Rua Santos Dumont ,4486,95043,1969-06-07
+18695879891,Valdecira Maurícia Farias da Mata,female,Brazil,Distrito Federal,Rua Primeiro de Maio ,4703,39583,1961-07-29
+30476187066,Mariângela Vieira Jesus,female,Brazil,Minas Gerais,Rua Espirito Santo ,5806,50978,1960-02-23
+60632121519,Jacó Viana Nunes,male,Brazil,Paraíba,Rua São Pedro ,7660,40209,1992-08-19
+88362173760,Guta Melo Monteiro,female,Brazil,Mato Grosso do Sul,Rua Belo Horizonte ,2287,13287,1964-01-10
+14488033379,Corsino Arquimino Lima Moreira,male,Brazil,Roraima,Rua Pernambuco ,5303,79702,1960-03-30
+71667079603,Helen Santos Lima,female,Brazil,São Paulo,Rua Rui Barbosa ,6267,20957,1973-08-08
+27979969370,Higino da Paz Viana,male,Brazil,Amazonas,Rua Dois,7149,65521,1959-05-16
+43907305529,Perpétua Porto Silva,female,Brazil,Sergipe,Rua Amazonas ,8817,38887,1971-06-22
+31091358858,Elias Clídio de Souza Campos,male,Brazil,Rondônia,Rua Duque de Caxias ,9739,44198,1981-10-24
+97528337905,Nói Vitorino Alves Duarte,male,Brazil,Santa Catarina,Rua Dezesseis de Maio,3070,43327,1964-07-07
+18419250355,Marta da Mata da Mata,female,Brazil,Goiás,Rua Piauí ,1017,22476,1967-10-30
+61789657158,Lídia Luciene Ribeiro Nogueira,female,Brazil,Espírito Santo,Rua São Sebastiao ,2906,87992,1959-09-19
+42794004858,Octaviano Ludgero Lopes Rodrigues,male,Brazil,Amapá,Rua Pará ,8005,83083,1954-07-25
+59106580704,Guido Porto Jesus,male,Brazil,Paraíba,Rua Vinte E Dois ,3432,89523,1971-09-10
+65800884790,Vinício Denil da Paz Oliveira,male,Brazil,Maranhão,Rua Pernambuco ,7542,57176,1957-06-23
+92135131028,Eduarda Niara da Rocha Ramos,female,Brazil,Mato Grosso do Sul,Rua Santa Catarina ,1366,36293,1991-03-19
+13773880709,Zeneida de Souza Campos,female,Brazil,Amapá,Rua José Bonifácio ,2157,48300,1947-04-12
+28934138868,Beto da Mota Pinto,male,Brazil,Rio de Janeiro,Rua Quinze de Novembro ,4797,26706,1948-08-10
+54974408608,Leila Rita Jesus Fernandes,female,Brazil,Rondônia,Rua Pará ,3633,26492,1972-11-26
+80032622947,Bruna Pereira Moura,female,Brazil,Tocantins,Rua Treze ,6003,36714,1971-05-05
+42486795351,Nancy Cavalcanti Gomes,female,Brazil,Mato Grosso,Rua Quatro,8808,21280,1953-01-19
+44553695203,Pepe Mendes Teixeira,male,Brazil,São Paulo,Rua Paraíba ,9268,62964,1958-08-21
+82323840571,Fáustia Wilma Nascimento Jesus,female,Brazil,Goiás,Rua Quinze de Novembro ,3895,37138,1956-01-12
+77412538843,Beto Araújo Cardoso,male,Brazil,Espírito Santo,Rua Paraíba ,9943,88701,1960-07-31
+99397319373,Adamastor Araújo da Rosa,male,Brazil,Roraima,Rua Bela Vista ,1707,73964,1987-10-06
+99431572025,Dener da Mota Rodrigues,male,Brazil,Pernambuco,Rua Maranhão ,4508,34156,1948-10-20
+96453725314,Silas Russel Pires das Neves,male,Brazil,Rio Grande do Norte,Rua Três,1286,52153,1961-07-02
+59290782907,Delfim Nascimento Dias Freitas,male,Brazil,Maranhão,Rua Tiradentes ,1969,17146,1948-07-16
+42632774191,Policarpo Jetro Mendes Viana,male,Brazil,Roraima,Rua Piauí ,2271,63937,1963-03-17
+95690393013,Boavida Graciano Rezende Ferreira,male,Brazil,Tocantins,Rua Santa Maria ,8449,27637,1981-03-23
+54248949788,Randolfo Porto Moreira,male,Brazil,Mato Grosso do Sul,Rua Boa Vista ,7153,16913,1996-11-01
+06605601227,Reinaldo Sérgio Nascimento Ferreira,male,Brazil,Goiás,Rua Vinte de Setembro,5577,84653,1986-03-22
+27151545746,Dena Catarina Barros Teixeira,female,Brazil,Roraima,Rua Carlos Gomes,7540,52294,1957-07-14
+43993611842,Abdul Guimar Silva da Mota,male,Brazil,Santa Catarina,Rua Castro Alves ,9035,35727,1977-05-04
+57988059367,Brandão da Luz Peixoto,male,Brazil,Acre,Rua Treze ,6281,22476,1952-03-17
+43958104655,Samara Adriane Barros da Rocha,female,Brazil,Amazonas,Avenida Vinícius de Morais,2089,27108,1970-05-19
+38165075704,Emeline Nogueira Pinto,female,Brazil,Distrito Federal,Rua Santa Rita ,4031,72984,1977-11-01
+61042329662,Alexandrino Abelâmio Jesus de Souza,male,Brazil,Paraná,Rua Quatro,7806,71169,1992-07-25
+77129960888,Aida Barbosa Souza,female,Brazil,São Paulo,Avenida da Democracia,8717,45790,1980-03-25
+89583418689,Priteche Ferreira Caldeira,male,Brazil,Ceará,Rua Sete de Setembro ,8820,83220,1995-07-07
+63836734892,Hilário Farias Araújo,male,Brazil,Piauí,Rua Santa Catarina ,5347,96475,1998-12-28
+98330794164,Marlice Moraes Alves,female,Brazil,Alagoas,Rua Treze ,2735,67022,1950-10-12
+00747066159,Adamantino Gastão Nogueira Moraes,male,Brazil,Pará,Avenida da Legalidade,7646,87608,1997-05-17
+16992771820,Acilino Torcato Aragão Araújo,male,Brazil,Sergipe,Avenida da Democracia,2206,63504,1975-03-20
+32779933749,Marice Emanuela Monteiro Cardoso,female,Brazil,Acre,Rua da Saudade,3606,59487,1977-04-28
+21298500477,Deusdedito Laureano Barbosa Carvalho,male,Brazil,Paraíba,Rua Paraná ,9776,58614,1968-06-10
+50834293230,Bete Georgina Gomes Moraes,female,Brazil,Mato Grosso do Sul,Rua São Francisco ,4994,80840,1973-12-21
+10530251678,Jório Porto Ramos,male,Brazil,Goiás,Rua São Pedro ,8217,52067,1995-09-05
+25655398032,Hilda Pereira da Mata,female,Brazil,Roraima,Beco dos Namorados,9384,69099,1964-02-02
+07246701037,Íven Porto Rodrigues,male,Brazil,Minas Gerais,Rua Treze de Maio ,4893,23292,1985-07-05
+58537385931,Salazar Dias Santos,male,Brazil,Rio Grande do Sul,Rua José Bonifácio ,6720,51490,1970-11-08
+23905392705,Joaquina Elisângela Viana Fernandes,female,Brazil,Ceará,Rua Rui Barbosa ,9579,66297,1953-08-10
+39220947562,Lemuel da Costa de Souza,male,Brazil,Paraná,Rua São Francisco ,8433,48842,1949-06-22
+65040040592,Lauro Gomes das Neves,male,Brazil,Santa Catarina,Rua Santa Maria ,526,37546,1950-03-27
+16592705860,Prudêncio Ulisses de Souza Duarte,male,Brazil,Pará,Rua Alagoas ,3581,80913,1986-02-05
+80996423914,Bertino Fogaça Silva,male,Brazil,Mato Grosso,Rua São Paulo ,3596,26032,2001-04-09
+87835443895,Dália Ribeiro Ribeiro,female,Brazil,Ceará,Rua Amazonas ,7463,54635,1970-06-05
+29984693223,Felício Adrualdo Alves Nascimento,male,Brazil,Espírito Santo,Avenida da Legalidade,9932,34762,1989-08-07
+00621004855,Clecira da Conceição Ferreira,female,Brazil,Paraná,Rua Doze ,334,47332,1944-11-11
+00184543405,Nichal Tristão Peixoto Sales,male,Brazil,Sergipe,Rua São Pedro ,5363,71417,1966-06-20
+63309955416,Marilaine Lizaine Nascimento Moura,female,Brazil,Roraima,Rua Piauí ,1105,66813,1964-04-04
+43103657815,Darlene da Rocha Farias,female,Brazil,Pernambuco,Rua Alagoas ,8470,27044,1949-02-23
+47335902263,Deusa Leila Gonçalves Caldeira,female,Brazil,Mato Grosso do Sul,Rua Vinte E Dois ,2728,98072,1992-05-28
+99878245259,Léia de Souza de Souza,female,Brazil,Rio Grande do Sul,Rua Paraíba ,4551,34887,1961-07-13
+23460451528,Deodato Xico Silva Barros,male,Brazil,Rio de Janeiro,Rua São Sebastiao ,5532,94745,1956-09-15
+33862808691,Leonaura Moura Moura,female,Brazil,Pernambuco,Rua Vinte de Setembro,7409,85159,1988-11-09
+98931862715,Josefina Rosemere da Rocha Ribeiro,female,Brazil,Rio Grande do Norte,Rua Dom Pedro Ii ,9314,60956,1978-02-16
+69179128852,Noara Araújo Farias,female,Brazil,Paraíba,Rua Primeiro de Maio ,6602,33530,1977-03-16
+68520286497,Miranda Suzana Rodrigues da Paz,female,Brazil,Roraima,Rua Santa Maria ,7054,88815,1958-08-10
+92897651428,Maitê Adna Freitas Nogueira,female,Brazil,Rio Grande do Sul,Rua Santa Luzia ,2233,20639,1986-10-27
+23022600659,Cris Sulani da Mota Oliveira,female,Brazil,Tocantins,Rua Principal,4705,12786,1954-12-13
+69641633686,Niete Rezende Viana,male,Brazil,Goiás,Rua João Xxiii,9118,68580,1968-01-04
+04725288018,Leiliane Nunes Santos,female,Brazil,Tocantins,Rua Belo Horizonte ,202,68188,1957-11-10
+10296566096,Aracema da Cunha das Neves,female,Brazil,Mato Grosso do Sul,Rua Santos Dumont ,5982,34235,1964-02-08
+45247472825,Betino da Mota Viana,male,Brazil,Paraíba,Rua Pernambuco ,541,97665,1945-01-26
+91625978824,Marcíntia Jocelaine Araújo da Rosa,female,Brazil,Bahia,Rua São Sebastiao ,1775,48823,1995-09-03
+64164245373,Liliana da Rosa Souza,female,Brazil,São Paulo,Avenida D. Pedro Ii,7267,92938,1957-09-06
+09146142180,Ivana Odara Rodrigues Campos,female,Brazil,Santa Catarina,Avenida Vinícius de Morais,9592,58656,1990-08-24
+19407143405,Adauto Aragão de Souza,male,Brazil,Rio Grande do Sul,Rua Quatro,3184,32136,1978-07-09
+26940756649,Oliveiros Samir Melo Nascimento,male,Brazil,Rio Grande do Sul,Rua Dezesseis de Maio,6496,47181,1966-01-16
+44106877481,Décio Hervê Vieira Fernandes,male,Brazil,Bahia,Rua Primeiro de Maio ,6052,75786,1979-04-21
+84098525492,Lea Moraes Silveira,female,Brazil,Rondônia,Rua São Luiz ,2228,19667,1970-07-29
+50430554720,Vani Odúlia Ramos Barbosa,female,Brazil,Rio de Janeiro,Rua Vinte de Setembro,8735,55983,1983-05-19
+42766634835,Sérgio Viana Viana,male,Brazil,Roraima,Rua Onze ,1362,59464,1970-07-07
+90456772787,Lisandra Nunes Aragão,female,Brazil,Goiás,Rua da Paz ,8145,21528,1994-05-24
+56402856441,Nascimento Nogueira Araújo,male,Brazil,Alagoas,Rua Amazonas ,4297,14740,1975-12-14
+61843345988,Jucineide Monteiro da Conceição,female,Brazil,Tocantins,Rua Dois,2723,56528,1952-05-19
+22600156817,Marcelina Walesca Viana Rodrigues,female,Brazil,Mato Grosso do Sul,Rua Dezesseis de Maio,84,74407,1960-03-20
+31688841079,Marilene Moreira Moreira,female,Brazil,Tocantins,Rua Santa Luzia ,7409,91002,1959-11-16
+32176188517,Gládis Josefa Gomes Araújo,female,Brazil,Pará,Rua São José ,2557,29426,1974-06-21
+90243697028,Cenilda Roberta da Mata Viana,female,Brazil,Rio de Janeiro,Rua Pernambuco ,9110,69141,1995-01-12
+47883086623,Naomi Antonieta Oliveira Martins,female,Brazil,Minas Gerais,Rua Tiradentes ,7428,77413,1960-02-11
+86841966453,Ciro Norival Novaes Duarte,male,Brazil,Amazonas,Rua Vinte de Setembro,2365,73857,1980-07-13
+06329623707,Giulia Mendes Pinto,female,Brazil,Piauí,Rua São Francisco ,4446,46895,1946-10-06
+11581014672,Massi Melo Jesus,female,Brazil,Rio Grande do Sul,Avenida Vinícius de Morais,28,70981,1960-10-26
+38726333016,Oneide Agnes Alves Nunes,female,Brazil,Maranhão,Avenida da Democracia,8913,87298,1992-01-01
+88931397635,Quaresma Natalino Rodrigues Santos,male,Brazil,Paraíba,Rua Minas Gerais ,2301,88607,1965-12-21
+91641269095,Plácida Cristiana Melo Carvalho,female,Brazil,Espírito Santo,Avenida da Democracia,1426,55182,1948-03-14
+59980809852,Vanner Odélia Silva Moura,female,Brazil,Goiás,Avenida da Democracia,187,81198,1980-05-27
+01401709240,Tereza Nunes Cavalcanti,female,Brazil,Amapá,Rua Vinte de Setembro,7316,53312,1977-11-11
+48266281930,Giulia Campos da Cunha,female,Brazil,Amapá,Rua São Jorge ,78,45405,1981-07-28
+08126866774,Laudelino Antonino Gonçalves Viana,male,Brazil,Sergipe,Rua São Jorge ,8782,79511,1996-08-24
+93369942145,Bárbara Raquélen da Cruz Caldeira,female,Brazil,Minas Gerais,Rua Paraná ,6840,28990,2001-03-10
+48600157345,Agnelo Monteiro Campos,male,Brazil,Ceará,Avenida D. Pedro Ii,7184,52312,1986-03-17
+85349273257,Rosano Zélio da Mata da Rosa,male,Brazil,Rio Grande do Norte,Rua São João ,5441,97269,1966-05-09
+71635969213,Norisete Peixoto da Conceição,female,Brazil,Piauí,Rua Santa Maria ,4277,44976,1969-01-06
+82473779554,Filoteu Ismael Cardoso Ferreira,male,Brazil,Ceará,Rua São João ,7151,74334,1989-10-13
+12001593567,Amadis Rodrigues Freitas,male,Brazil,Mato Grosso,Beco dos Namorados,5971,53153,1954-09-16
+68772064412,Aparício da Paz da Cunha,male,Brazil,Goiás,Rua Dezesseis de Maio,4044,85128,1945-01-14
+21689842681,Cida Denísia Almeida Campos,female,Brazil,Mato Grosso,Rua Três,9820,14422,1983-01-04
+15903977319,Márcia da Costa Moraes,female,Brazil,Rio de Janeiro,Rua Bela Vista ,5936,62215,1991-08-24
+07803288395,Dafne Costa Gonçalves,female,Brazil,Paraíba,Rua Duque de Caxias ,2437,75658,1977-05-19
+71640552831,Lidório Liciniano Moura Gomes,male,Brazil,Paraná,Rua Rio de Janeiro ,6745,70431,1957-03-13
+15031348857,Zelita Carolina Pereira das Neves,female,Brazil,Ceará,Rua Vinte de Setembro,8062,98074,1950-05-25
+33852695276,Marinei Alves de Souza,female,Brazil,Rio Grande do Norte,Rua Carlos Gomes,4666,58664,1964-09-09
+87763586806,Clemêncio Dias Pereira,male,Brazil,Distrito Federal,Rua Doze ,7008,38609,1992-10-30
+96896266220,Inácia Marta Carvalho Monteiro,female,Brazil,Paraná,Rua Amazonas ,4002,88491,1969-01-20
+88445469151,Hermínio Helier da Rosa da Luz,male,Brazil,Roraima,Travessa dos Martírios,9449,22620,1955-12-30
+57379212486,Giuliana Fernandes da Conceição,female,Brazil,Pernambuco,Rua São João ,5667,57523,1979-04-09
+35316031606,Nichal Teixeira Campos,male,Brazil,Mato Grosso do Sul,Rua Treze de Maio ,8871,31714,1981-03-13
+36531472152,Zenilda Areusa Pires da Rosa,female,Brazil,Espírito Santo,Rua São Francisco ,5785,43505,1948-07-08
+94446620877,Ediane Alessandra Ferreira da Mota,female,Brazil,Espírito Santo,Rua Quatro,8345,97654,1996-06-26
+61178674678,Crispiana Abigail Pinto Mendes,female,Brazil,Piauí,Rua São João ,4759,88635,1993-07-28
+35126768069,Eleutéria Berta Cavalcanti Lima,female,Brazil,Rio de Janeiro,Rua da Paz ,4223,78194,2000-11-18
+71255724552,Serena Aurélia Aragão Melo,female,Brazil,Mato Grosso,Rua Sete de Setembro ,7524,83610,1969-05-26
+57012502241,Adna Sílnior Barbosa da Paz,female,Brazil,Goiás,Rua Santa Catarina ,5981,74408,1960-01-08
+81399061604,Janardo Viana Freitas,male,Brazil,Amazonas,Avenida Vinícius de Morais,1873,26420,1998-04-01
+38899349068,Tomé Aristides Gomes Almeida,male,Brazil,Sergipe,Rua Santa Luzia ,9674,87093,1968-06-06
+22994469441,Sândi da Mota Barros,female,Brazil,Sergipe,Rua Três,1315,13062,1988-01-04
+44450653015,Principiano Melo Barros,male,Brazil,Acre,Rua São Paulo ,3940,30051,1993-12-15
+60355793283,Plácida Fernandes da Mata,female,Brazil,Rondônia,Rua Dois,693,81965,1963-05-07
+22462164085,Iracema Zelaci Rezende Duarte,female,Brazil,Minas Gerais,Rua Vinte E Dois ,6473,60362,1955-12-09
+39739824567,Denísia Lílian da Rocha Jesus,female,Brazil,Alagoas,Rua João Xxiii,9833,96159,1996-06-11
+13492345958,Aldemar Lima da Cruz,male,Brazil,Acre,Rua Santa Maria ,4185,94276,1962-03-04
+55197065404,Maritana Gomes da Rocha,female,Brazil,Pernambuco,Rua Castro Alves ,7617,49803,1992-05-29
+03810903308,Marilaine Vilma Pinto Novaes,female,Brazil,Roraima,Rua Treze de Maio ,9688,81864,1964-06-22
+39866972342,Undina Aparecida Novaes Pinto,female,Brazil,Pernambuco,Rua da Paz ,5853,69247,1945-07-12
+35946560999,Willelmina Martins Lima,female,Brazil,Distrito Federal,Rua Santa Maria ,5370,49687,1971-10-31
+20880153077,Yassmim Cleci de Souza Barbosa,female,Brazil,São Paulo,Avenida D. Pedro Ii,5404,71574,1973-02-07
+61298401175,Nataniel Ringo Fernandes Almeida,male,Brazil,Espírito Santo,Travessa dos Martírios,6411,22908,1948-04-22
+92535802666,Ulda da Rosa Jesus,female,Brazil,Mato Grosso,Avenida da Democracia,158,42966,1972-04-09
+19116110892,Vili Melo Moreira,male,Brazil,Mato Grosso,Travessa dos Açorianos,9803,52922,1948-08-08
+75316596139,Ndrea Peixoto Martins,female,Brazil,Sergipe,Rua Principal,172,47838,1947-01-04
+92841957035,Diogo Oliveira Farias,male,Brazil,Rio de Janeiro,Rua Duque de Caxias ,556,85433,1975-10-21
+13590120650,Mércia Caldeira Fernandes,female,Brazil,Paraíba,Travessa dos Martírios,4305,32323,1946-12-31
+19580985615,Joyce Romarilda Fernandes da Mata,female,Brazil,Santa Catarina,Rua São João ,5823,51351,1984-09-05
+80159407982,Lindamar Monteiro da Rocha,female,Brazil,Rio Grande do Sul,Rua da Paz ,1286,29013,1968-04-08
+86874834334,Neuci de Souza da Luz,female,Brazil,Distrito Federal,Rua Mato Grosso ,7321,82144,1955-05-24
+36540032579,Clem da Rosa da Cruz,female,Brazil,Pará,Rua Rui Barbosa ,3262,25242,1968-05-30
+50595581838,Nilzete Iolene Barbosa Pinto,female,Brazil,Ceará,Rua Sete de Setembro ,5640,39241,1971-07-25
+75916019432,Gaudência Andressa da Costa Sales,female,Brazil,Ceará,Rua Das Flores ,2231,60472,1983-02-08
+48161780448,Elisah Francisca Cavalcanti Rodrigues,female,Brazil,Amapá,Rua Tiradentes ,7610,89812,1952-07-04
+68030086830,Lídio da Conceição da Cunha,male,Brazil,Pernambuco,Avenida Brasil ,9595,91674,1974-01-03
+72700080306,Francisco de Sales Santos da Conceição,male,Brazil,Amazonas,Rua Das Flores ,9797,77730,1969-02-09
+98415598670,Rosalva Luciene Gonçalves Souza,female,Brazil,Mato Grosso,Rua Pará ,7092,46438,1950-05-16
+71411638650,Mélvin Teixeira Souza,male,Brazil,Rio Grande do Norte,Rua Dezesseis de Maio,3017,81280,1945-11-04
+20159399551,Zeni Vanesa da Mata Gomes,female,Brazil,Bahia,Rua Vinte E Um,1573,25576,1978-11-02
+19588594584,Tanise Nogueira Freitas,female,Brazil,Paraná,Rua Carlos Gomes,1526,61644,1983-11-14
+67865114104,Airton Severiano Silveira Fernandes,male,Brazil,Amapá,Rua São Paulo ,5968,96304,1982-11-07
+49969456003,Yane Josina da Conceição Teixeira,female,Brazil,Pernambuco,Rua Minas Gerais ,133,26938,1995-01-06
+47357137671,Fausto Albano Gonçalves Silveira,male,Brazil,Tocantins,Rua São José ,1110,35488,1988-04-29
+43199776414,Paulina Gomes Melo,female,Brazil,Maranhão,Rua Maranhão ,4322,19952,1959-03-20
+88173723544,Cinira Alves Araújo,female,Brazil,Paraíba,Rua Dezenove de Outubro,9869,12605,1957-02-03

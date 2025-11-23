@@ -1,0 +1,8 @@
+{"timestamp":"2025-11-23T19:32:57.994425","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-23T19:33:29.430270","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-23T19:34:00.666784","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-23T19:34:31.899595","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-23T19:35:03.169240","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-23T19:35:34.397321","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-23T19:36:05.617270","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-23T19:36:36.861808","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
