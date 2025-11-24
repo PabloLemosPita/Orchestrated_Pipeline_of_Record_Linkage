@@ -1,0 +1,11 @@
+{"timestamp":"2025-11-24T13:54:33.048416","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-24T13:54:33.049381","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-24T13:54:40.529706Z","level":"info","event":"   index_Erro  index_Ouro  score_nome  ...  numero    cep data_nascimento_Ouro","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T13:54:40.530387Z","level":"info","event":"0           4           0    0.574242  ...    4567  66578           1987-06-21","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T13:54:40.531040Z","level":"info","event":"1           5           0    0.479385  ...    4567  66578           1987-06-21","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T13:54:40.531547Z","level":"info","event":"2           7           0    0.529906  ...    4567  66578           1987-06-21","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T13:54:40.531995Z","level":"info","event":"3           8           0    0.566867  ...    4567  66578           1987-06-21","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T13:54:40.532185Z","level":"info","event":"4          14           0    0.561836  ...    4567  66578           1987-06-21","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T13:54:40.532324Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T13:54:40.532434Z","level":"info","event":"[5 rows x 20 columns]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T13:54:40.533064","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator"}

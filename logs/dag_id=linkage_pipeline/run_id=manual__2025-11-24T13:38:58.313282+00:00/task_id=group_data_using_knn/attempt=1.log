@@ -1,0 +1,9 @@
+{"timestamp":"2025-11-24T13:39:24.249422","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-24T13:39:24.249945","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-24T13:39:25.992438Z","level":"error","event":"INFO:recordlinkage:Classification - start training KMeansClassifier","chan":"stderr","logger":"task"}
+{"timestamp":"2025-11-24T13:39:25.992838Z","level":"error","event":"INFO:recordlinkage:Classification - training computation time: ~0.25s","chan":"stderr","logger":"task"}
+{"timestamp":"2025-11-24T13:39:25.993145Z","level":"error","event":"INFO:recordlinkage:Classification - predict matches and non-matches","chan":"stderr","logger":"task"}
+{"timestamp":"2025-11-24T13:39:25.470571","level":"info","event":"Classification - start training KMeansClassifier","logger":"recordlinkage"}
+{"timestamp":"2025-11-24T13:39:25.716960","level":"info","event":"Classification - training computation time: ~0.25s","logger":"recordlinkage"}
+{"timestamp":"2025-11-24T13:39:25.717086","level":"info","event":"Classification - predict matches and non-matches","logger":"recordlinkage"}
+{"timestamp":"2025-11-24T13:39:25.748168","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator"}

@@ -1,0 +1,11 @@
+{"timestamp":"2025-11-24T14:01:28.247520","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-24T14:01:28.248052","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkage_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-24T14:01:34.131513Z","level":"info","event":"   index_Erro  index_Ouro  ...  score_estado  final_score","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T14:01:34.131993Z","level":"info","event":"0           4           0  ...      0.465608     0.619326","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T14:01:34.132217Z","level":"info","event":"1           5           0  ...      0.492063     0.592814","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T14:01:34.132428Z","level":"info","event":"2           7           0  ...      0.465608     0.629221","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T14:01:34.132597Z","level":"info","event":"3           8           0  ...      0.511905     0.594677","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T14:01:34.133364Z","level":"info","event":"4          14           0  ...      0.601190     0.661116","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T14:01:34.134065Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T14:01:34.134619Z","level":"info","event":"[5 rows x 6 columns]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-24T14:01:34.135256","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator"}
