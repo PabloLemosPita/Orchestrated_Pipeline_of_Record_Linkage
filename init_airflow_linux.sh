@@ -8,6 +8,6 @@ docker-compose up airflow-init
 
 docker-compose up -d
 
-sleep 15
+sleep 60
 
 xdg-open "http://localhost:8080"
